@@ -1,7 +1,7 @@
 // Boost-X entry (Node 22, standard library only, no network).
 // Copies POSTS.json to the output directory, reads it back, and
 // validates it holds 1-4 distinct X post addresses. The entry is
-// the posts: four quote posts from @Ampun19990 answering different
+// the posts: four quote posts from @Indraono1990 answering different
 // newest @makefunai posts, each carrying @makefunai and the play
 // code, each target liked by the same account.
 // Run: mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts

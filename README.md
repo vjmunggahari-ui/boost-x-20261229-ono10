@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261229-2000/vjmunggahari-ui/boost-x-20261229-ono10/rank.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261229-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261229-2000/vjmunggahari-ui/boost-x-20261229-ono10/reward.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261229-2000)
 
-Four quote posts from @Ampun19990 answering @makefunai newest posts, each carrying @makefunai and the play code, each target liked by the same account. POSTS.json lists the four post addresses.
+Four quote posts from @Indraono1990 answering @makefunai newest posts, each carrying @makefunai and the play code, each target liked by the same account. POSTS.json lists the four post addresses.
 
 ## Run it
 
