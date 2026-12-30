@@ -25,4 +25,8 @@ for (const p of posts) {
     process.exit(1);
   }
 }
-console.log(`POSTS.json ok: ${posts.length} posts`);
+if (new Set(posts).size !== posts.length) {
+  console.error('POSTS.json posts must be distinct');
+  process.exit(1);
+}
+console.log(`POSTS.json ok: ${posts.length} distinct posts`);
